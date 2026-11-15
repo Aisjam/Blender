@@ -1,5 +1,5 @@
-[submodule "Blender-to-Game-Engine-Addon"]
-	path = Blender-to-Game-Engine-Addon
+[submodule "Addons/Blender-to-Game-Engine-Addon"]
+	path = Addons/Blender-to-Game-Engine-Addon
 	url = https://github.com/Aisjam/Blender-to-Game-Engine-Addon.git
 [submodule "Addons/Align-Origin-Axes-to-Cursor"]
 	path = Addons/Align-Origin-Axes-to-Cursor
