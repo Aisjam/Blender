@@ -1,0 +1,3 @@
+[submodule "Blender-to-Game-Engine-Addon"]
+	path = Blender-to-Game-Engine-Addon
+	url = https://github.com/Aisjam/Blender-to-Game-Engine-Addon.git
