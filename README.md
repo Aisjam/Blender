@@ -10,6 +10,7 @@ This repository is where I share those tools with anyone who might find them use
 
 | Module | Description | Compatibility |
 | --- | --- | --- |
+| [Rename Mesh Children](https://github.com/Aisjam/Blender-renamemeshchild) | Renames mesh datablocks to match their owning object names from the Outliner right-click menu. | Blender 3.6+ |
 | [ThreadMaker](https://github.com/Aisjam/blender-threadmaker) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. | Blender 4.2+ |
 | [Align Origin Axes to Cursor](https://github.com/Aisjam/Blender-Align-Origin-Axes-to-Cursor) | Aligns a selected local axis of each mesh towards the 3D Cursor without moving its visible geometry. | See module README |
 | [Blender to Game Engine](https://github.com/Aisjam/Blender-to-Game-Engine-Addon) | Exports individual, grouped or scene assets to OBJ/FBX for game engines. | Legacy — Blender 2.74 |

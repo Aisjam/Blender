@@ -7,3 +7,6 @@
 [submodule "Addons/ThreadMaker"]
 	path = Addons/ThreadMaker
 	url = https://github.com/Aisjam/blender-threadmaker.git
+[submodule "Addons/Rename-Mesh-Children"]
+	path = Addons/Rename-Mesh-Children
+	url = https://github.com/Aisjam/Blender-renamemeshchild.git
