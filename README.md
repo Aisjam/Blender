@@ -6,6 +6,22 @@ I use Blender for 3D modelling, animation, visualisation, and procedural workflo
 
 This repository is where I share those tools with anyone who might find them useful.
 
+## Publicly available modules
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
+| [ThreadMaker](https://github.com/Aisjam/blender-threadmaker) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. | Blender 4.2+ |
+| [Align Origin Axes to Cursor](https://github.com/Aisjam/Blender-Align-Origin-Axes-to-Cursor) | Aligns a selected local axis of each mesh towards the 3D Cursor without moving its visible geometry. | See module README |
+| [Blender to Game Engine](https://github.com/Aisjam/Blender-to-Game-Engine-Addon) | Exports individual, grouped or scene assets to OBJ/FBX for game engines. | Legacy — Blender 2.74 |
+
+The public modules are included as Git submodules under `Addons/`. Clone the collection with:
+
+```bash
+git clone --recurse-submodules https://github.com/Aisjam/Blender.git
+```
+
+For an existing clone, run `git submodule update --init --recursive`.
+
 ## YouTube
 
 I also create videos covering 3D modelling, Blender, creative software, and projects I'm working on.

@@ -4,3 +4,6 @@
 [submodule "Addons/Align-Origin-Axes-to-Cursor"]
 	path = Addons/Align-Origin-Axes-to-Cursor
 	url = https://github.com/Aisjam/Blender-Align-Origin-Axes-to-Cursor.git
+[submodule "Addons/ThreadMaker"]
+	path = Addons/ThreadMaker
+	url = https://github.com/Aisjam/blender-threadmaker.git
