@@ -10,3 +10,12 @@
 [submodule "Addons/Rename-Mesh-Children"]
 	path = Addons/Rename-Mesh-Children
 	url = https://github.com/Aisjam/Blender-renamemeshchild.git
+[submodule "Addons/Mesh-to-Wavetable"]
+	path = Addons/Mesh-to-Wavetable
+	url = https://github.com/Aisjam/blender-mesh-to-wavetable.git
+[submodule "Addons/Parametric-Modelling-Suite"]
+	path = Addons/Parametric-Modelling-Suite
+	url = https://github.com/Aisjam/blender-parametric-modelling.git
+[submodule "Addons/Splinewright"]
+	path = Addons/Splinewright
+	url = https://github.com/Aisjam/blender-spline-wright.git

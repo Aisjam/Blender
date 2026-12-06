@@ -8,11 +8,36 @@ This repository is where I share those tools with anyone who might find them use
 
 ## Publicly available modules
 
+### Procedural & parametric modelling
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
+| [Parametric Modelling Suite](https://github.com/Aisjam/blender-parametric-modelling) | Ten non-destructive Geometry Nodes modifier assets for forms, structures, surfaces, distribution and detailing. Includes a workflow for saving customised modifiers to the Asset Browser. | Blender 4.3+ |
+| [Splinewright](https://github.com/Aisjam/blender-spline-wright) | Rule-based modular assembly along splines and planar grids, with automatic fitting, corner-aware alignment, pattern variation and optional curve deformation. | Blender 4.3+ |
+
+### Mesh modelling & fabrication
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
+| [ThreadMaker](https://github.com/Aisjam/blender-threadmaker) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. | Blender 4.2+ |
+
+### Object & scene utilities
+
 | Module | Description | Compatibility |
 | --- | --- | --- |
 | [Rename Mesh Children](https://github.com/Aisjam/Blender-renamemeshchild) | Renames mesh datablocks to match their owning object names from the Outliner right-click menu. | Blender 3.6+ |
-| [ThreadMaker](https://github.com/Aisjam/blender-threadmaker) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. | Blender 4.2+ |
 | [Align Origin Axes to Cursor](https://github.com/Aisjam/Blender-Align-Origin-Axes-to-Cursor) | Aligns a selected local axis of each mesh towards the 3D Cursor without moving its visible geometry. | See module README |
+
+### Sound design
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
+| [Mesh to Wavetable](https://github.com/Aisjam/blender-mesh-to-wavetable) | Converts orthographic mesh projections into mono audio wavetables for synthesizers such as Vital, with six directions, multiple objects, projection zoom and waveform previews. | Blender 4.2+ |
+
+### Game development & export
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
 | [Blender to Game Engine](https://github.com/Aisjam/Blender-to-Game-Engine-Addon) | Exports individual, grouped or scene assets to OBJ/FBX for game engines. | Legacy — Blender 2.74 |
 
 The public modules are included as Git submodules under `Addons/`. Clone the collection with:
