@@ -69,12 +69,17 @@ Please check compatibility with your version of Blender before using any scripts
 
 If you find a bug, have a suggestion, or want to share something you've created using these tools, feel free to open an issue.
 
-## Links
-
-- Website: https://aisjam.com.au
-- YouTube: https://www.youtube.com/@aisjam3D
-- GitHub: https://github.com/Aisjam
-
 ---
 
-Created by Aisjam.
+## Support & Connect
+
+If you find this tool useful, consider giving the repository a ⭐ on GitHub. It helps others discover the project and supports the continued development of free creative tools.
+
+- [Website](https://aisjam.com.au/)
+- [GitHub](https://github.com/Aisjam)
+- [YouTube — Aisjam](https://www.youtube.com/@Aisjam)
+- [YouTube — Aisjam 3D](https://www.youtube.com/@aisjam3D)
+- [YouTube — Aisjam Immersive](https://www.youtube.com/@AisjamImmersive)
+- [Explore more Blender tools](https://github.com/Aisjam/Blender)
+
+Created by [Aisjam](https://aisjam.com.au/)
