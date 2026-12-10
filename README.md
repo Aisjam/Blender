@@ -38,9 +38,10 @@ This repository is where I share those tools with anyone who might find them use
 
 | Module | Description | Compatibility |
 | --- | --- | --- |
+| [Blender to Horizon Studio Export](https://github.com/Aisjam/blender-to-horizon-studio-export) | Exports USDA assets with PNG texture validation and normalisation, batch export, non-destructive geometry preparation, and optional material detection, naming and channel packing. Prototype; Horizon Studio importer testing pending. | Blender 5.2+ |
 | [Blender to Game Engine](https://github.com/Aisjam/Blender-to-Game-Engine-Addon) | Exports individual, grouped or scene assets to OBJ/FBX for game engines. | Legacy — Blender 2.74 |
 
-The public modules are included as Git submodules under `Addons/`. Clone the collection with:
+Existing bundled modules are included as Git submodules under `Addons/`. Other modules can be downloaded from their linked repositories. Clone the collection with:
 
 ```bash
 git clone --recurse-submodules https://github.com/Aisjam/Blender.git
