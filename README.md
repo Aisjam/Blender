@@ -49,6 +49,15 @@ git clone --recurse-submodules https://github.com/Aisjam/Blender.git
 
 For an existing clone, run `git submodule update --init --recursive`.
 
+## Gradient Mapper
+
+Selection-driven gradient atlas texturing for Blender 4.2+ with raycast ambient occlusion, gradient profiles and standard UV mapping. Version 0.5.8 enforces Principled BSDF, one material slot and `UVMap`, and repairs legacy emission materials when loading Blender files.
+
+- [Gradient Mapper repository](https://github.com/Aisjam/blender-gradient-mapper)
+- **[Download Gradient Mapper v0.5.8 (Blender installer ZIP)](https://github.com/Aisjam/blender-gradient-mapper/raw/main/dist/Gradient_Mapper_0.5.8.zip)**
+
+Repository access is required for this download.
+
 ## YouTube
 
 I also create videos covering 3D modelling, Blender, creative software, and projects I'm working on.
