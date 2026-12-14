@@ -13,13 +13,20 @@ This repository is where I share those tools with anyone who might find them use
 | Module | Description | Compatibility |
 | --- | --- | --- |
 | [Parametric Modelling Suite](https://github.com/Aisjam/blender-parametric-modelling) | Ten non-destructive Geometry Nodes modifier assets for forms, structures, surfaces, distribution and detailing. Includes a workflow for saving customised modifiers to the Asset Browser. | Blender 4.3+ |
-| [Splinewright](https://github.com/Aisjam/blender-spline-wright) | Rule-based modular assembly along splines and planar grids, with automatic fitting, corner-aware alignment, pattern variation and optional curve deformation. | Blender 4.3+ |
+| [Splinewright](https://github.com/Aisjam/blender-spline-wright)<br>[Download v0.2.0](https://github.com/Aisjam/blender-spline-wright/raw/main/dist/Splinewright_0.2.0.zip) | Rule-based modular assembly along splines and planar grids, with automatic fitting, corner-aware alignment, pattern variation and optional curve deformation. | Blender 4.3+ |
 
 ### Mesh modelling & fabrication
 
 | Module | Description | Compatibility |
 | --- | --- | --- |
-| [ThreadMaker](https://github.com/Aisjam/blender-threadmaker) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. | Blender 4.2+ |
+| [ThreadMaker](https://github.com/Aisjam/blender-threadmaker)<br>[Download v0.4.0](https://github.com/Aisjam/blender-threadmaker/raw/main/dist/ThreadMaker-0.4.0.zip) | Makes visual screw threads directly from selected cylindrical geometry, with optional matching cap threads. Intended for visual modelling, not manufacturing tolerances. | Blender 4.2+ |
+| [LP Cracks Toolkit](https://github.com/Aisjam/blender-lowpoly-cracks-toolkit)<br>[Download v0.3.3](https://github.com/Aisjam/blender-lowpoly-cracks-toolkit/raw/main/releases/LP_Cracks_Toolkit_0.3.3.zip) | Generates seeded stress cracks, branching Y fractures, lightning cracks, chipped edges, corners and surface pits using Boolean cutters. Supports cracks that follow connected faces, density-based scattering and non-destructive damage with a baked-copy option. | Blender 4.2+ (tested 4.3.2) |
+
+### Materials & texturing
+
+| Module | Description | Compatibility |
+| --- | --- | --- |
+| [Gradient Mapper](https://github.com/Aisjam/blender-gradient-mapper)<br>[Download v0.5.8](https://github.com/Aisjam/blender-gradient-mapper/raw/main/dist/Gradient_Mapper_0.5.8.zip) | Selection-driven gradient atlas texturing with baked UV shading, raycast ambient occlusion, custom material profiles, topology-flow and screen projection. Uses standard `UVMap`, a single material slot and Principled BSDF for game-ready assets. | Blender 4.2+ (tested 4.3.2) |
 
 ### Object & scene utilities
 
@@ -38,8 +45,10 @@ This repository is where I share those tools with anyone who might find them use
 
 | Module | Description | Compatibility |
 | --- | --- | --- |
-| [Blender to Horizon Studio Export](https://github.com/Aisjam/blender-to-horizon-studio-export) | Exports USDA assets with PNG texture validation and normalisation, batch export, non-destructive geometry preparation, and optional material detection, naming and channel packing. Prototype; Horizon Studio importer testing pending. | Blender 5.2+ |
+| [Blender to Horizon Studio Export](https://github.com/Aisjam/blender-to-horizon-studio-export) | Exports USDA assets with PNG texture validation and normalisation, batch export, non-destructive geometry preparation, and optional material detection, naming and channel packing. Prototype; verify importer compatibility with your own assets. | Blender 5.2+ |
 | [Blender to Game Engine](https://github.com/Aisjam/Blender-to-Game-Engine-Addon) | Exports individual, grouped or scene assets to OBJ/FBX for game engines. | Legacy — Blender 2.74 |
+
+Where a direct download is provided, use the versioned installer ZIP rather than GitHub's **Code → Download ZIP** source archive. Follow the installation instructions in each module's repository.
 
 Existing bundled modules are included as Git submodules under `Addons/`. Other modules can be downloaded from their linked repositories. Clone the collection with:
 
@@ -48,15 +57,6 @@ git clone --recurse-submodules https://github.com/Aisjam/Blender.git
 ```
 
 For an existing clone, run `git submodule update --init --recursive`.
-
-## Gradient Mapper
-
-Selection-driven gradient atlas texturing for Blender 4.2+ with raycast ambient occlusion, gradient profiles and standard UV mapping. Version 0.5.8 enforces Principled BSDF, one material slot and `UVMap`, and repairs legacy emission materials when loading Blender files.
-
-- [Gradient Mapper repository](https://github.com/Aisjam/blender-gradient-mapper)
-- **[Download Gradient Mapper v0.5.8 (Blender installer ZIP)](https://github.com/Aisjam/blender-gradient-mapper/raw/main/dist/Gradient_Mapper_0.5.8.zip)**
-
-Repository access is required for this download.
 
 ## YouTube
 
