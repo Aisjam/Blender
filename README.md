@@ -32,6 +32,7 @@ This repository is where I share those tools with anyone who might find them use
 
 | Module | Description | Compatibility |
 | --- | --- | --- |
+| [Origin Toolkit](https://github.com/Aisjam/blender-origin-toolkit)<br>[Download v1.0.0](https://github.com/Aisjam/blender-origin-toolkit/raw/main/dist/origin_toolkit-1.0.0.zip) | Brings origin controls into one sidebar panel. Snap pivots to object bounds, world axes or selected geometry for precise spawning, scaling and rotation. Supports shared pivots for multi-part assets. | Blender 4.2+ (tested 4.3.2) |
 | [Rename Mesh Children](https://github.com/Aisjam/Blender-renamemeshchild) | Renames mesh datablocks to match their owning object names from the Outliner right-click menu. | Blender 3.6+ |
 | [Align Origin Axes to Cursor](https://github.com/Aisjam/Blender-Align-Origin-Axes-to-Cursor) | Aligns a selected local axis of each mesh towards the 3D Cursor without moving its visible geometry. | See module README |
 
